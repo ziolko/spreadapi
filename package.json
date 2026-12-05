@@ -4,6 +4,6 @@
     "build": "terser -c -o spread-api.min.js -- spread-api.js"
   },
   "dependencies": {
-    "terser": "^5.3.8"
+    "terser": "^5.51.3"
   }
 }
